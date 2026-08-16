@@ -1,0 +1,14 @@
+{
+  "name": "postgres-event-sourcing-ledger",
+  "title": "Postgres Event Sourcing Ledger",
+  "niche": "event-sourced account balance reconstruction",
+  "target_user": "backend architects",
+  "primary_skill": "PostgreSQL event modeling",
+  "secondary_skills": "SQL, immutable events, projections",
+  "stack": "SQL, PostgreSQL",
+  "kind": "sql",
+  "workflow": "Insert account events and reconstruct balances using SQL window logic.",
+  "expected_output": "Balance projection and event audit.",
+  "logic": "event-sourcing",
+  "language": ""
+}
